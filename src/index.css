@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta cromática de Mi Jaragual */
+  --color-jaragual-green-50:  #f0fdf4;
+  --color-jaragual-green-100: #dcfce7;
+  --color-jaragual-green-500: #22c55e;
+  --color-jaragual-green-800: #166534;
+  --color-jaragual-brown-100: #f5f5f4;
+  --color-jaragual-brown-800: #57534e;
+  --color-jaragual-brown-900: #44403c;
+
+  /* Tipografía base */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Estilos base globales */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

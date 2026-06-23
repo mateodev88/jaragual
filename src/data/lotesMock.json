@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "nombre": "Lote 1",
+    "variedad": "Laurina",
+    "plantas": 600,
+    "area": 0.5,
+    "altitud": 1610,
+    "fechaSiembra": "2025-02-06",
+    "estado": "Crecimiento",
+    "distanciaSiembra": "1.7 - 2.3"
+  },
+  {
+    "id": 2,
+    "nombre": "Lote 2",
+    "variedad": "Bourbon Rosado",
+    "plantas": 5000,
+    "area": 1.1,
+    "altitud": 1620,
+    "fechaSiembra": "2025-03-20",
+    "estado": "Crecimiento",
+    "distanciaSiembra": "1.7 - 2.3"
+  },
+  {
+    "id": 3,
+    "nombre": "Lote 3",
+    "variedad": "Cenicafé",
+    "plantas": 7000,
+    "area": 1.7,
+    "altitud": 1590,
+    "fechaSiembra": "2025-04-16",
+    "estado": "Producción",
+    "distanciaSiembra": "1.7 - 2.3"
+  },
+  {
+    "id": 4,
+    "nombre": "Lote 4",
+    "variedad": "Típica Mejorado",
+    "plantas": 2400,
+    "area": 1.2,
+    "altitud": 1600,
+    "fechaSiembra": "2025-05-30",
+    "estado": "Crecimiento",
+    "distanciaSiembra": "1.7 - 2.3"
+  },
+  {
+    "id": 5,
+    "nombre": "Lote 5",
+    "variedad": "Geisha",
+    "plantas": 1230,
+    "area": 1.1,
+    "altitud": 1630,
+    "fechaSiembra": "2025-04-16",
+    "estado": "Renovación",
+    "distanciaSiembra": "1.7 - 2.3"
+  },
+  {
+    "id": 6,
+    "nombre": "Lote 6",
+    "variedad": "Bourbon Sidra",
+    "plantas": 800,
+    "area": 1.1,
+    "altitud": 1615,
+    "fechaSiembra": "2025-04-16",
+    "estado": "Zoca",
+    "distanciaSiembra": "1.7 - 2.3"
+  },
+  {
+    "id": 7,
+    "nombre": "Lote 7",
+    "variedad": "Eugenoide",
+    "plantas": 500,
+    "area": 1.1,
+    "altitud": 1605,
+    "fechaSiembra": "2025-05-09",
+    "estado": "Crecimiento",
+    "distanciaSiembra": "1.7 - 2.3"
+  }
+]
