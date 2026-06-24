@@ -47,3 +47,13 @@
 - [ ] Revisar la responsividad de la interfaz (que se vea bien en móvil y escritorio).
 - [ ] Asegurar consistencia en fuentes, márgenes y paleta de colores (tonos verdes/cafés agrícolas).
 - [ ] Realizar una limpieza de consola (eliminar `console.log` de prueba).
+
+## Fase 9 - Interactividad: Búsqueda y Filtrado de Lotes
+- [ ] Diseñar y crear componente `FiltrosLotes.jsx` con los campos de entrada de búsqueda y selectores.
+- [ ] Declarar y coordinar los estados de filtros (`busqueda`, `filtroEstado`, `filtroVariedad`) en `App.jsx`.
+- [ ] Implementar la función de filtrado dinámico del array de lotes en `App.jsx`.
+- [ ] Pasar `lotesFiltrados` a `ResumenDashboard` para la reactividad dinámica de métricas.
+- [ ] Pasar `lotesFiltrados` a `LoteList`.
+- [ ] Agregar validación y visualización de mensaje para el estado vacío en `LoteList` cuando no haya lotes resultantes.
+- [ ] Verificar el correcto funcionamiento manual de los filtros, botón de limpiar y respuesta reactiva del linter/build.
+

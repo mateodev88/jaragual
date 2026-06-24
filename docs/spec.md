@@ -20,9 +20,23 @@ Debe mostrar:
 
 ---
 
+### Búsqueda y Filtrado (Interactivo)
+
+Debe permitir al usuario filtrar los lotes mostrados en tiempo real mediante:
+* **Búsqueda por texto**: Buscar coincidencias parciales (insensibles a mayúsculas y minúsculas) en el nombre del lote o en el nombre de la variedad.
+* **Filtro de Estado**: Selector con las opciones de estado existentes (Crecimiento, Producción, Zoca, Renovación).
+* **Filtro de Variedad**: Selector con las variedades de café únicas presentes en los datos de la finca.
+* **Limpiar Filtros**: Botón para restaurar los valores iniciales de todos los filtros, visible cuando hay algún filtro activo.
+
+Las métricas del Dashboard Principal (Total Lotes, Total Plantas, Área Total y Distribución por Estado) se recalcularán dinámicamente según los filtros activos para reflejar solo los lotes visibles.
+
+Si no se encuentran lotes que coincidan con la búsqueda o filtros aplicados, la aplicación debe mostrar de forma elegante un mensaje amigable indicando que no se encontraron coincidencias.
+
+---
+
 ### Listado de Lotes
 
-Debe mostrar todos los lotes registrados.
+Debe mostrar los lotes registrados que coincidan con los filtros aplicados.
 
 Cada lote se visualizará mediante una tarjeta.
 
